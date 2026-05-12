@@ -1,0 +1,11 @@
+cd /mnt/c/Users/gaura/OneDrive/Desktop/EVERYTHING/zapier2.0
+kubectl get pods -n zapier
+
+// Grafana //
+gaura@AjayGaur:/mnt/c/Users/gaura/OneDrive/Desktop/EVERYTHING/zapier2.0$ kubectl port-forward svc/monitoring-stack-grafana 3000:80 -n monitoring
+
+//prometheus//
+gaura@AjayGaur:/mnt/c/Users/gaura/OneDrive/Desktop/EVERYTHING/zapier2.0$ kubectl port-forward svc/monitoring-stack-kube-prom-prometheus 9090:9090 -n monitoring
+
+//at grafana explorer write this
+container_cpu_usage_seconds_total
