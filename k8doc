@@ -1,4 +1,5 @@
 cd /mnt/c/Users/gaura/OneDrive/Desktop/EVERYTHING/zapier2.0
+kubectl config set-context --current --namespace=zapier
 kubectl get pods -n zapier
 
 // Grafana //
